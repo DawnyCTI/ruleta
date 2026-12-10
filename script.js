@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ========================================================================
     // === CONFIGURACIÓN DE PROBABILIDAD AUMENTADA (30% MÁS DE CHANCE) ===
     // Escribe aquí los nombres exactos (o en minúsculas, no importa)
-    // que quieres que tengan más probabilidad de salir.
+    // que quieres que tengan más probabilidad de salir.L
     // Si lo dejas vacío [], todos tendrán la misma probabilidad normal.
     const privilegedParticipants = [
         "YNGRI BERROA MARTINEZ",
