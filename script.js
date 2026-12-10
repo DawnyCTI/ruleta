@@ -42,7 +42,14 @@ document.addEventListener("DOMContentLoaded", () => {
     // Si lo dejas vacío [], todos tendrán la misma probabilidad normal.
     const privilegedParticipants = [
         "YNGRI BERROA MARTINEZ",
-        "ANTONI EDUAL BAEZ"
+        "ANTONI EDUAL BAEZ",
+        "SILVESTRE PAREDES VASQUEZ",
+        "NEYLA MILAGROS REYNOSO BARRIENTOS",
+        "CANDIDO DE LA CRUZ BERROA",
+        "ROSA NUÑEZ ENCARNACION",
+        "DAWNY CHALAS TELEMACO",
+        "JOAQUIN UPIA UPIA",
+        "STEVEN PAREDES CASTILLO"
     ];
     // ========================================================================
 
